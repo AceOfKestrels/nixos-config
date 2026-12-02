@@ -7,10 +7,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1794963576,
-        "narHash": "sha256-+CPrP74GDJ63f7bgEFC9Av4hbxc7K9WUNv1ZVRifRe8=",
+        "lastModified": 1796227281,
+        "narHash": "sha256-l5CoMxw+zfj5FiLOXo+c1LdK2+1daO8CZo9dr8cc5ZE=",
         "ref": "master",
-        "rev": "2b13c9cb3aa20653e6f8ee0b7f8331a53ea9b0a9",
+        "rev": "59203fe21486d6b9db18b5b1dcf6a3e6d5dac8b3",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/nix-community/home-manager.git"
@@ -41,10 +41,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1795182910,
-        "narHash": "sha256-3JgYEJn97SNWxwE50JK8eV2ntaklEJSLkdbWQ5E0A2U=",
+        "lastModified": 1796168273,
+        "narHash": "sha256-GD5ZSt6ZNUTlWrXuc+ZDBNZXop6xlUXySDbE514vUfM=",
         "ref": "main",
-        "rev": "7b3798fe98bbcedd979a62408b08912606d5c891",
+        "rev": "b1a4df12be2869e1e78c0ce8e460f6fee2bc3939",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/KestrelsDevelopment/KestrIx.git"
@@ -58,10 +58,10 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1795085501,
-        "narHash": "sha256-S5keGWzaKpuXo9MNoIC2FfTIuTyTnx8P4NhYJMEsTLI=",
+        "lastModified": 1796087880,
+        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
         "ref": "nixos-unstable",
-        "rev": "0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
+        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/NixOS/nixpkgs.git"
@@ -75,10 +75,10 @@
     },
     "nixpkgs-master": {
       "locked": {
-        "lastModified": 1795187554,
-        "narHash": "sha256-5q5/viwCcXSA4S2cSaKdjdYrHhk64qFbjLhCMlJnyeM=",
+        "lastModified": 1796227084,
+        "narHash": "sha256-wqMvLswf/98eXSbkC+mkoeCBfEv8Canc+Z1vdmQgqLQ=",
         "ref": "master",
-        "rev": "9996594bd38077de6a018ec17453ba3d99182787",
+        "rev": "625d42746af86f7b6905998e09483d22adae7333",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/NixOS/nixpkgs.git"

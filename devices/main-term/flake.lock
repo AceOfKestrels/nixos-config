@@ -41,10 +41,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1796401240,
-        "narHash": "sha256-glxniXYcE4w6t5i0SSfl2iRT1iNcT6n4J52KEZayFDA=",
+        "lastModified": 1796531898,
+        "narHash": "sha256-qbubcicmDsxsUVthUv5WFdfAdWdFfyQmlPjSkFQ4MZs=",
         "ref": "master",
-        "rev": "d1cf0f656eb69a0d2806b8ca8c58eeaabb71de7c",
+        "rev": "f06f91ad43ac40f9919a32d671feff3777260870",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/nix-community/home-manager.git"
@@ -75,10 +75,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1796363386,
-        "narHash": "sha256-TkAVUrHUoJGN1rg48Pj5zGzLmDGIIG6IFOBgBpVE70I=",
+        "lastModified": 1796566594,
+        "narHash": "sha256-wp6/nGKMPPasMcRKibzNJ4SmP9yPt46GCsK24+Ti07w=",
         "ref": "main",
-        "rev": "0b88e8000025bb39ee4f008b2aab4113531bb0c9",
+        "rev": "fb97d754b802a63bd0099e42ea9ee7fde3949f21",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/KestrelsDevelopment/KestrIx.git"
@@ -139,10 +139,10 @@
     },
     "nixpkgs-master": {
       "locked": {
-        "lastModified": 1796409153,
-        "narHash": "sha256-XxJPUJdAkggtDAGIa/OD7XP9saO/5Fg6DOI24R4Wjmo=",
+        "lastModified": 1796588097,
+        "narHash": "sha256-8WM8yVNAwyuY0crjEZnBN+CSEknJEbst6NNxnolmEFM=",
         "ref": "master",
-        "rev": "44e064c2e9b25ccc28cfcc7d059e12d6447719a2",
+        "rev": "ee913135571704c7c808e628332bedda4e7f7cf0",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/NixOS/nixpkgs.git"
@@ -235,10 +235,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1796353221,
-        "narHash": "sha256-tKpgnniZzHs0eu/1P+dvZ2admRcLS/nXtul1D0QUlgg=",
+        "lastModified": 1796551691,
+        "narHash": "sha256-6bXEjVZ9ZLtXiCQEyTBYIllCpCq3DokJT1bHLCYoWbw=",
         "ref": "master",
-        "rev": "1928353e39033deab9c4e158c48ece41258878ce",
+        "rev": "3634862b2b099c01fad1fad1be7896458f22a279",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/oxalica/rust-overlay"

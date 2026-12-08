@@ -7,10 +7,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1796227281,
-        "narHash": "sha256-l5CoMxw+zfj5FiLOXo+c1LdK2+1daO8CZo9dr8cc5ZE=",
+        "lastModified": 1796710576,
+        "narHash": "sha256-CtXp+8J+20o1ujJIWB8DDrRlKYeEKhdS8BHajrOI93E=",
         "ref": "master",
-        "rev": "59203fe21486d6b9db18b5b1dcf6a3e6d5dac8b3",
+        "rev": "8eb1f6c4d3ab977a0d154dd4f057cdebefaacc1e",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/nix-community/home-manager.git"
@@ -41,10 +41,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1796168273,
-        "narHash": "sha256-GD5ZSt6ZNUTlWrXuc+ZDBNZXop6xlUXySDbE514vUfM=",
+        "lastModified": 1796747277,
+        "narHash": "sha256-lmZHft3mZTnWF4jgXLF+Yp99miv+NtP2QcC/QZtb4Yw=",
         "ref": "main",
-        "rev": "b1a4df12be2869e1e78c0ce8e460f6fee2bc3939",
+        "rev": "67624d01742c38ba37ad354cf80699db7ab3ccd6",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/KestrelsDevelopment/KestrIx.git"
@@ -75,10 +75,10 @@
     },
     "nixpkgs-master": {
       "locked": {
-        "lastModified": 1796227084,
-        "narHash": "sha256-wqMvLswf/98eXSbkC+mkoeCBfEv8Canc+Z1vdmQgqLQ=",
+        "lastModified": 1796754155,
+        "narHash": "sha256-NhUNRA9N4t1xLKhiK/fyTjnCmu8SNDoUJVe7rrRw0gg=",
         "ref": "master",
-        "rev": "625d42746af86f7b6905998e09483d22adae7333",
+        "rev": "76e5f03029dfcfad3daca73b0818d87b838c54f1",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/NixOS/nixpkgs.git"

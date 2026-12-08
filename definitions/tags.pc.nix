@@ -10,7 +10,7 @@ let
         ../modules/development/php.home.nix
         ../modules/development/java.home.nix
         ../modules/programs/teamspeak.home.nix
-        ../modules/programs/teamviewer.nix
+        #../modules/programs/teamviewer.nix
         ../modules/programs/onlyoffice.home.nix
         ../modules/utility/video.nix
         ../modules/gaming/ckan.nix

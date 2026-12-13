@@ -75,10 +75,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1797107530,
-        "narHash": "sha256-jmQ55UGhGaXFIaJL5Lsoy6HQ1EPtoP4Gd2ivQ2JOKcM=",
+        "lastModified": 1797190247,
+        "narHash": "sha256-AtuetZB2U2OeHuCncx1IHqG7O1em7nhGgjXzwD1VZ54=",
         "ref": "main",
-        "rev": "9a48f9d0e3126a39cce7eee522382806f0b136cd",
+        "rev": "116d9c602f1e6a1315a435c23be41e8f4924530c",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/KestrelsDevelopment/KestrIx.git"

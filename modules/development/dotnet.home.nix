@@ -2,7 +2,7 @@
 
 {
     home.packages = with pkgs; [
-        pkgsStable.jetbrains.rider
+        rider
 
         # yaak
     ];

@@ -2,7 +2,7 @@
 
 {
     home.packages = with pkgs; [
-        jetbrains.idea
+        intellij-idea
     ];
 
     imports = [ ../libraries/java.home.nix ];

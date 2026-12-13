@@ -2,7 +2,7 @@
 
 {
     home.packages = with pkgs; [
-        jetbrains.webstorm
+        webstorm
 
         # yaak
 

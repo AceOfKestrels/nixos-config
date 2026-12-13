@@ -41,16 +41,16 @@
         ]
       },
       "locked": {
-        "lastModified": 1796747277,
-        "narHash": "sha256-lmZHft3mZTnWF4jgXLF+Yp99miv+NtP2QcC/QZtb4Yw=",
-        "ref": "main",
-        "rev": "67624d01742c38ba37ad354cf80699db7ab3ccd6",
+        "lastModified": 1797188024,
+        "narHash": "sha256-AtuetZB2U2OeHuCncx1IHqG7O1em7nhGgjXzwD1VZ54=",
+        "ref": "dev",
+        "rev": "6a842e42374c0ba5f1a716782109be37abfc1554",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/KestrelsDevelopment/KestrIx.git"
       },
       "original": {
-        "ref": "main",
+        "ref": "dev",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/KestrelsDevelopment/KestrIx.git"

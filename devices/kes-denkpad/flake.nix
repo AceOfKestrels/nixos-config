@@ -19,7 +19,7 @@
         };
 
         kestrix = {
-            url = "git+https://github.com/KestrelsDevelopment/KestrIx.git?shallow=1&ref=main";
+            url = "git+https://github.com/KestrelsDevelopment/KestrIx.git?shallow=1&ref=dev";
             inputs.nixpkgs.follows = "nixpkgs";
             inputs.nixpkgs-stable.follows = "nixpkgs-stable";
             inputs.nixpkgs-unstable.follows = "nixpkgs-unstable";

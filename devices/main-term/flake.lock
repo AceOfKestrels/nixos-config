@@ -75,10 +75,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1797190247,
-        "narHash": "sha256-AtuetZB2U2OeHuCncx1IHqG7O1em7nhGgjXzwD1VZ54=",
+        "lastModified": 1797191322,
+        "narHash": "sha256-Myy3ZfP19obwl3BNE5oXqyANoNi7dDCEn1CUTuH93Gc=",
         "ref": "main",
-        "rev": "116d9c602f1e6a1315a435c23be41e8f4924530c",
+        "rev": "8c7a7cf6ddbc3cf9a1e10563770f3e21dd8928b9",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/KestrelsDevelopment/KestrIx.git"
@@ -139,10 +139,10 @@
     },
     "nixpkgs-master": {
       "locked": {
-        "lastModified": 1797186160,
-        "narHash": "sha256-Be6hTHboKcTH3NWoSQ6gSXTvZwtuCpTXYkIbaWhbAgg=",
+        "lastModified": 1797275742,
+        "narHash": "sha256-PsaHeuijReWHMtkh3gaFUFtS1CQriSQK+JUcq9y+PpY=",
         "ref": "master",
-        "rev": "4e00bd6501e949458ff73473d3b52048c88056cd",
+        "rev": "57670ed5ba9f9b37e1c48031bb3c1f3abc734822",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/NixOS/nixpkgs.git"
@@ -235,10 +235,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1797176844,
-        "narHash": "sha256-1UCh4V8vr2l/OrYeVgwVdDHORYG0XsY0PHi1rqJRqpg=",
+        "lastModified": 1797267994,
+        "narHash": "sha256-pE17kWMafXLEPPWqnKJI7JBbLxuxdnA8SSkUrhmpEcs=",
         "ref": "master",
-        "rev": "620b6d10bec8609fc1978eeab96076a56cbf8221",
+        "rev": "4740c1e9f7ac4f135d7944780e1e891f5605a9cd",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/oxalica/rust-overlay"

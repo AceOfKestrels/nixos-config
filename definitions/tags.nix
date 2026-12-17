@@ -65,7 +65,6 @@ let
 
         ../modules/users/kes.nix
         ../modules/gaming/morrowind.home.nix
-        ../modules/gaming/guild-wars-2.home.nix
 
         ../modules/programs/wireguard.nix
     ];

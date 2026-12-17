@@ -25,6 +25,7 @@ let
 
         # ../modules/gaming/convergence.home.nix
         ../modules/gaming/amethyst.home.nix
+        ../modules/gaming/guild-wars-2.home.nix
     ];
 
     mel = [ ];

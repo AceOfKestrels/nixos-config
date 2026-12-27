@@ -44,7 +44,7 @@ let
         ../modules/programs/tor.nix
         ../modules/programs/veracrypt.nix
         ../modules/utility/locale-en.nix
-        ../modules/programs/solaar.nix
+        #../modules/programs/solaar.nix
     ];
 
     annika = [

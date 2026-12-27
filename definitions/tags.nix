@@ -49,7 +49,7 @@ let
 
     annika = [
         ../modules/programs/chrome.home.nix
-        ../modules/programs/drawio.home.nix
+        #../modules/programs/drawio.home.nix
         ../modules/programs/hcloud.home.nix
 
         ../modules/users/annika.nix
@@ -57,7 +57,7 @@ let
 
     kes = [
         ../modules/programs/nvim.home.nix
-        ../modules/programs/drawing.home.nix
+        #../modules/programs/drawing.home.nix
         ../modules/utility/env.kes.home.nix
 
         ../modules/programs/librewolf.nix
